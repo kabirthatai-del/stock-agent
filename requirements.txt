@@ -1,0 +1,7 @@
+python-telegram-bot==21.6
+groq
+yfinance
+pandas
+numpy
+ta
+python-dotenv
